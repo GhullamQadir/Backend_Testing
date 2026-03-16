@@ -6,3 +6,4 @@ python-dotenv
 gTTS
 langchain
 langchain-google-genai
+edge-tts
